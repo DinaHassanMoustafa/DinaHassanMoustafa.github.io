@@ -1,0 +1,289 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dina Hassan | Cybersecurity Engineer</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080f1e;
+    color: #eaf1ff;
+    line-height: 1.7;
+}
+
+header {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0c1729;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #dbeafe;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+section {
+    padding: 85px 10%;
+}
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 58px);
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+}
+
+.hero h3 {
+    color: #94a3b8;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 650px;
+    color: #b8c5d9;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #0284c7;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    width: fit-content;
+}
+
+.btn:hover {
+    background: #0369a1;
+}
+
+.section-title {
+    color: #38bdf8;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: #101e33;
+    padding: 25px;
+    border: 1px solid #1e3655;
+    border-radius: 12px;
+    margin-bottom: 18px;
+}
+
+.card h3 {
+    color: #7dd3fc;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #b8c5d9;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill {
+    background: #122c47;
+    border: 1px solid #075985;
+    color: #7dd3fc;
+    padding: 10px 18px;
+    border-radius: 6px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #0c1729;
+    color: #94a3b8;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+    nav a {
+        margin: 5px;
+        font-size: 12px;
+    }
+    section {
+        padding: 60px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">DINA HASSAN</div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h3>Hello, I'm</h3>
+    <h1>Dina <span>Hassan</span></h1>
+    <h3>Cybersecurity & Network Security Engineer</h3>
+    <p>
+        Engineering graduate with a professional background
+        in Networking and Network Security, currently working
+        as a SOC Technology Engineer.
+        Passionate about cybersecurity, infrastructure security,
+        and continuous learning.
+    </p>
+    <a href="#about" class="btn">Explore My Portfolio</a>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="card">
+        <p>
+            I am an Engineering graduate from Alexandria University
+            with a strong foundation in Networking and Cybersecurity.
+            I have professional experience in Network Administration
+            and Network Security, and I currently work as a
+            SOC Technology Engineer.
+            <br><br>
+            I hold CCNA, CCNP, and Ethical Hacking certifications
+            through an MCIT scholarship.
+            I am continuously developing my technical knowledge
+            and practical skills in cybersecurity.
+        </p>
+    </div>
+</section>
+
+<section id="experience">
+    <h2 class="section-title">Professional Experience</h2>
+
+    <div class="card">
+        <h3>SOC Technology Engineer</h3>
+        <p>Current Role</p>
+        <p>Working in the Security Operations Center technology field.</p>
+    </div>
+
+    <div class="card">
+        <h3>Network Security</h3>
+        <p>Previous Professional Experience</p>
+        <p>Experience in network security and IT infrastructure.</p>
+    </div>
+
+    <div class="card">
+        <h3>Network Administrator</h3>
+        <p>Previous Professional Experience</p>
+        <p>Experience in network administration and infrastructure management.</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills">
+        <span class="skill">Networking</span>
+        <span class="skill">Network Security</span>
+        <span class="skill">Cybersecurity</span>
+        <span class="skill">SOC Technology</span>
+        <span class="skill">Ethical Hacking</span>
+        <span class="skill">Linux</span>
+        <span class="skill">Virtualization</span>
+        <span class="skill">IT Infrastructure</span>
+    </div>
+</section>
+
+<section id="certifications">
+    <h2 class="section-title">Certifications</h2>
+
+    <div class="card">
+        <h3>CCNA</h3>
+        <p>Cisco Certified Network Associate</p>
+    </div>
+
+    <div class="card">
+        <h3>CCNP</h3>
+        <p>Cisco Certified Network Professional</p>
+    </div>
+
+    <div class="card">
+        <h3>Ethical Hacking</h3>
+        <p>MCIT Scholarship</p>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Projects & Practical Labs</h2>
+    <div class="card">
+        <h3>Cybersecurity & Networking Labs</h3>
+        <p>
+            Practical labs and technical exercises in networking,
+            cybersecurity, and ethical hacking.
+            Detailed project documentation will be added here.
+        </p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Let's Connect</h2>
+    <div class="card">
+        <p>Interested in cybersecurity, networking, and professional opportunities.</p>
+        <p>LinkedIn: Add your LinkedIn profile URL here</p>
+        <p>Email: Add your professional email here</p>
+        <a class="btn" href="https://www.linkedin.com/" target="_blank">
+            Connect on LinkedIn
+        </a>
+    </div>
+</section>
+
+<footer>
+    © 2026 Dina Hassan | Professional Portfolio
+</footer>
+
+</body>
+</html>
