@@ -1,477 +1,821 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Dina Hassan - SOC Technology Engineer | Cybersecurity | Network Security | Networking">
-    <meta name="keywords" content="Dina Hassan, Cybersecurity, SOC Engineer, Network Security, Ethical Hacking, CCNA, CCNP">
+  <meta name="description" content="Dina Hassan - SOC Technology Engineer, Cybersecurity and Network Security Professional.">
+  <meta name="keywords" content="Dina Hassan, Cybersecurity, SOC, Networking, Network Security, CCNA, CCNP, Ethical Hacking">
 
-    <title>Dina Hassan | Cybersecurity & SOC Engineer</title>
+  <title>Dina Hassan | Cybersecurity & SOC</title>
 
-    <link rel="stylesheet" href="./assets/css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <style>
+    :root {
+      --bg: #080d1b;
+      --surface: #101a2e;
+      --surface-light: #17243b;
+      --text: #f3f6ff;
+      --muted: #aab6cc;
+      --accent: #45d6cf;
+      --accent2: #8b7cff;
+      --border: rgba(255,255,255,.09);
+    }
 
-    <style>
-        .hero-avatar {
-            width: 280px;
-            height: 280px;
-            border-radius: 50%;
-            border: 4px solid #2506ad;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: auto;
-            background: linear-gradient(135deg, #050816, #170b3b);
-            box-shadow: 0 0 35px rgba(37, 6, 173, .45);
-            color: #fff;
-            font-size: 110px;
-            font-weight: bold;
-        }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
 
-        .skill-list {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 15px;
-            padding: 25px 0;
-        }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
 
-        .skill-item {
-            padding: 14px 22px;
-            border-radius: 8px;
-            background: #2506ad;
-            color: white;
-            font-size: 16px;
-        }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-        .project-note {
-            padding: 20px;
-            line-height: 1.8;
-        }
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
 
-        .contact-details {
-            text-align: center;
-            padding: 25px;
-            line-height: 2.2;
-        }
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(8,13,27,.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
 
-        .contact-details a {
-            color: #2506ad;
-        }
-    </style>
+    .nav {
+      min-height: 75px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-size: 14px;
+      transition: .3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .menu-btn {
+      display: none;
+      background: none;
+      border: 0;
+      color: white;
+      font-size: 27px;
+      cursor: pointer;
+    }
+
+    section {
+      padding: 100px 0;
+      scroll-margin-top: 65px;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-top: 120px;
+      background:
+        radial-gradient(circle at 80% 30%, rgba(69,214,207,.12), transparent 30%),
+        radial-gradient(circle at 15% 75%, rgba(139,124,255,.13), transparent 30%);
+    }
+
+    .hero-content {
+      display: grid;
+      grid-template-columns: 1.4fr .8fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      letter-spacing: 3px;
+      font-size: 13px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 6vw, 65px);
+      line-height: 1.15;
+      margin-bottom: 20px;
+    }
+
+    h1 span {
+      color: var(--accent);
+    }
+
+    .hero-description {
+      color: var(--muted);
+      max-width: 620px;
+      font-size: 17px;
+      margin-bottom: 30px;
+    }
+
+    .typing {
+      color: var(--accent);
+      font-weight: bold;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #07121b;
+      font-weight: bold;
+      transition: .3s;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(69,214,207,.2);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--accent);
+    }
+
+    .social-link {
+      color: var(--accent);
+      font-weight: bold;
+    }
+
+    .avatar {
+      width: 270px;
+      height: 270px;
+      border-radius: 50%;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 110px;
+      font-weight: bold;
+      color: var(--accent);
+      border: 2px solid var(--accent);
+      background: linear-gradient(145deg, #14243c, #171332);
+      box-shadow: 0 0 55px rgba(69,214,207,.15);
+    }
+
+    .section-title {
+      font-size: 34px;
+      text-align: center;
+      margin-bottom: 12px;
+    }
+
+    .section-title span {
+      color: var(--accent);
+    }
+
+    .section-subtitle {
+      color: var(--muted);
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .about-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 35px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .about-card h3 {
+      color: var(--accent);
+      font-size: 23px;
+      margin-bottom: 15px;
+    }
+
+    .about-card p {
+      color: var(--muted);
+      margin-bottom: 15px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      padding: 25px;
+      border-radius: 13px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      transition: .3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: var(--accent);
+    }
+
+    .card-icon {
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      color: var(--accent);
+      margin-bottom: 10px;
+      font-size: 19px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 13px;
+    }
+
+    .skill {
+      padding: 12px 19px;
+      background: var(--surface-light);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      font-size: 14px;
+    }
+
+    .timeline {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .timeline-item {
+      border-left: 2px solid var(--accent);
+      padding: 5px 0 28px 25px;
+      position: relative;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -7px;
+      top: 10px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .timeline-item h3 {
+      color: var(--accent);
+      font-size: 20px;
+    }
+
+    .timeline-item p {
+      color: var(--muted);
+    }
+
+    .contact-card {
+      max-width: 700px;
+      margin: auto;
+      text-align: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 40px 25px;
+    }
+
+    .contact-card p {
+      color: var(--muted);
+      margin-bottom: 25px;
+    }
+
+    footer {
+      padding: 25px;
+      text-align: center;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 800px) {
+      .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 40px;
+      }
+
+      .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .buttons {
+        justify-content: center;
+      }
+
+      .avatar {
+        width: 210px;
+        height: 210px;
+        font-size: 85px;
+      }
+
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .menu-btn {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        padding: 20px;
+        background: var(--surface);
+        flex-direction: column;
+        gap: 18px;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 520px) {
+      section {
+        padding: 75px 0;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about-card {
+        padding: 23px;
+      }
+
+      .section-title {
+        font-size: 28px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<!-- Header -->
 <header>
-    <a href="#home" class="logo">
-        <i class="fas fa-shield-alt"></i> Dina Hassan
-    </a>
+  <div class="container nav">
+    <a class="logo" href="#home">Dina Hassan.</a>
 
-    <div id="menu" class="fas fa-bars"></div>
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">
+      ☰
+    </button>
 
-    <nav class="navbar">
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#certifications">Certifications</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#expertise">Expertise</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
 </header>
 
-<!-- Home -->
-<section class="home" id="home">
+<main>
 
-    <div id="particles-js"></div>
+  <!-- HOME -->
+  <section class="hero" id="home">
+    <div class="container hero-content">
 
-    <div class="content">
-        <h2>
-            Hi There,<br>
-            I'm Dina <span>Hassan</span>
-        </h2>
+      <div>
+        <p class="eyebrow">Cybersecurity | Networking | SOC</p>
 
-        <p>
-            Cybersecurity | <span class="typing-text"></span>
+        <h1>
+          Hi, I'm Dina<br>
+          <span>Hassan</span>
+        </h1>
+
+        <p class="hero-description">
+          I'm a <span class="typing" id="typing">SOC Technology Engineer</span>.
+          Passionate about cybersecurity, network security,
+          and building secure IT environments.
         </p>
 
-        <a href="#about" class="btn">
-            <span>About Me</span>
-            <i class="fas fa-arrow-circle-down"></i>
+        <div class="buttons">
+          <a class="btn" href="#about">Discover More</a>
+          <a class="btn btn-outline" href="#contact">Let's Connect</a>
+        </div>
+
+        <a class="social-link"
+           href="https://www.linkedin.com/in/dina-hassan-6b8987aa"
+           target="_blank" rel="noopener noreferrer">
+          Connect on LinkedIn ↗
         </a>
+      </div>
 
-        <div class="socials">
-            <ul class="social-icons">
-                <li>
-                    <a href="https://linkedin.com/in/dina-hassan-6b8987aa"
-                       target="_blank" aria-label="LinkedIn">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                </li>
-            </ul>
-        </div>
-    </div>
-
-    <div class="image">
-        <div class="hero-avatar">D</div>
-    </div>
-
-</section>
-
-<!-- About -->
-<section class="about" id="about">
-
-    <h2 class="heading">
-        <i class="fas fa-user-alt"></i>
-        About <span>Me</span>
-    </h2>
-
-    <div class="row">
-
-        <div class="content">
-            <h3>I'm Dina Hassan</h3>
-
-            <span class="tag">
-                SOC Technology Engineer | Cybersecurity
-            </span>
-
-            <p>
-                I am an Engineering graduate from Alexandria University
-                with a professional background in Networking,
-                Network Administration, and Network Security.
-            </p>
-
-            <p>
-                I hold CCNA, CCNP, and Ethical Hacking certifications
-                through the MCIT scholarship.
-                My professional journey includes experience in
-                Network Administration and Network Security,
-                and I currently work as a SOC Technology Engineer.
-            </p>
-
-            <p>
-                I am passionate about cybersecurity, network defense,
-                security technologies, and continuously developing
-                my technical skills.
-            </p>
-
-            <div class="box-container">
-                <div class="box">
-                    <p><span> Field: </span> Cybersecurity & Networking</p>
-                    <p><span> Location: </span> Egypt</p>
-                    <p><span> Education: </span> Faculty of Engineering</p>
-                </div>
-            </div>
-
-            <div class="resumebtn">
-                <!-- Add your CV link here when ready -->
-                <a href="#contact" class="btn">
-                    <span>Contact Me</span>
-                    <i class="fas fa-envelope"></i>
-                </a>
-            </div>
-        </div>
+      <div class="avatar" aria-label="Dina Hassan initial">D</div>
 
     </div>
-</section>
+  </section>
 
-<!-- Skills -->
-<section class="skills" id="skills">
-
-    <h2 class="heading">
-        <i class="fas fa-laptop-code"></i>
-        Technical <span>Skills</span>
-    </h2>
-
+  <!-- ABOUT -->
+  <section id="about">
     <div class="container">
-        <div class="skill-list">
+      <h2 class="section-title">About <span>Me</span></h2>
+      <p class="section-subtitle">A little introduction</p>
 
-            <div class="skill-item">Networking</div>
-            <div class="skill-item">Network Administration</div>
-            <div class="skill-item">Network Security</div>
-            <div class="skill-item">Cybersecurity</div>
-            <div class="skill-item">SOC Technologies</div>
-            <div class="skill-item">Ethical Hacking</div>
-            <div class="skill-item">Cisco Networking</div>
-            <div class="skill-item">Security Fundamentals</div>
+      <div class="about-card reveal">
+        <h3>SOC Technology Engineer</h3>
 
-        </div>
+        <p>
+          I am an Engineering graduate from Alexandria University,
+          with a professional background in networking,
+          network administration, and network security.
+        </p>
+
+        <p>
+          I hold CCNA, CCNP, and Ethical Hacking certifications
+          through the MCIT scholarship.
+        </p>
+
+        <p>
+          My professional experience includes Network Administration
+          and Network Security. I currently work as a
+          SOC Technology Engineer.
+        </p>
+
+        <p>
+          I am passionate about cybersecurity, network defense,
+          and continuously developing my technical knowledge
+          through hands-on learning and practical labs.
+        </p>
+      </div>
     </div>
+  </section>
 
-</section>
-
-<!-- Education -->
-<section class="education" id="education">
-
-    <h1 class="heading">
-        <i class="fas fa-graduation-cap"></i>
-        My <span>Education</span>
-    </h1>
-
-    <div class="box-container">
-
-        <div class="box">
-            <div class="content">
-                <h3>Faculty of Engineering</h3>
-                <p>Alexandria University, Egypt</p>
-                <h4>Graduate</h4>
-            </div>
-        </div>
-
-    </div>
-</section>
-
-<!-- Certifications -->
-<section class="education" id="certifications">
-
-    <h2 class="heading">
-        <i class="fas fa-certificate"></i>
-        Professional <span>Certifications</span>
-    </h2>
-
-    <div class="box-container">
-
-        <div class="box">
-            <div class="content">
-                <h3>CCNA</h3>
-                <p>Cisco Certified Network Associate</p>
-            </div>
-        </div>
-
-        <div class="box">
-            <div class="content">
-                <h3>CCNP</h3>
-                <p>Cisco Certified Network Professional</p>
-            </div>
-        </div>
-
-        <div class="box">
-            <div class="content">
-                <h3>Ethical Hacking</h3>
-                <p>MCIT Scholarship</p>
-            </div>
-        </div>
-
-    </div>
-</section>
-
-<!-- Experience -->
-<section class="experience" id="experience">
-
-    <h2 class="heading">
-        <i class="fas fa-briefcase"></i>
-        Professional <span>Experience</span>
-    </h2>
-
-    <div class="timeline">
-
-        <div class="container right">
-            <div class="content">
-                <div class="tag">
-                    <h2>Current Role</h2>
-                </div>
-                <div class="desc">
-                    <h3>SOC Technology Engineer</h3>
-                    <p>Current Position</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="container left">
-            <div class="content">
-                <div class="tag">
-                    <h2>Previous Experience</h2>
-                </div>
-                <div class="desc">
-                    <h3>Network Security</h3>
-                    <p>Previous Professional Experience</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="container right">
-            <div class="content">
-                <div class="tag">
-                    <h2>Previous Experience</h2>
-                </div>
-                <div class="desc">
-                    <h3>Network Administrator</h3>
-                    <p>Previous Professional Experience</p>
-                </div>
-            </div>
-        </div>
-
-    </div>
-</section>
-
-<!-- Projects -->
-<section class="work" id="projects">
-
-    <h2 class="heading">
-        <i class="fas fa-laptop-code"></i>
-        Projects & <span>Practical Labs</span>
-    </h2>
-
-    <div class="box-container">
-
-        <div class="box">
-            <div class="content project-note">
-                <div class="tag">
-                    <h3>Networking Labs</h3>
-                </div>
-                <p>
-                    Practical networking exercises focused on
-                    Cisco technologies, network configuration,
-                    and troubleshooting.
-                </p>
-            </div>
-        </div>
-
-        <div class="box">
-            <div class="content project-note">
-                <div class="tag">
-                    <h3>Ethical Hacking Labs</h3>
-                </div>
-                <p>
-                    Hands-on cybersecurity learning and ethical
-                    hacking exercises covering reconnaissance,
-                    enumeration, and security testing.
-                </p>
-            </div>
-        </div>
-
-        <div class="box">
-            <div class="content project-note">
-                <div class="tag">
-                    <h3>Network Security</h3>
-                </div>
-                <p>
-                    Practical learning in network defense,
-                    security concepts, and infrastructure protection.
-                </p>
-            </div>
-        </div>
-
-    </div>
-
-</section>
-
-<!-- Contact -->
-<section class="contact" id="contact">
-
-    <h2 class="heading">
-        <i class="fas fa-headset"></i>
-        Get in <span>Touch</span>
-    </h2>
-
+  <!-- EXPERTISE -->
+  <section id="expertise">
     <div class="container">
-        <div class="content">
+      <h2 class="section-title">Areas of <span>Expertise</span></h2>
+      <p class="section-subtitle">My professional focus</p>
 
-            <div class="contact-details">
+      <div class="grid">
 
-                <h3>Let's Connect!</h3>
-
-                <p>
-                    Interested in cybersecurity, networking,
-                    and professional opportunities.
-                    Feel free to connect with me.
-                </p>
-
-                <p>
-                    <i class="fab fa-linkedin"></i>
-                    <a href="https://linkedin.com/in/dina-hassan-6b8987aa"
-                       target="_blank">
-                        Connect with me on LinkedIn
-                    </a>
-                </p>
-
-                <!-- Add your professional email when ready -->
-
-            </div>
-
+        <div class="card reveal">
+          <div class="card-icon">🌐</div>
+          <h3>Networking</h3>
+          <p>
+            Networking foundations, Cisco technologies,
+            network administration, and troubleshooting.
+          </p>
         </div>
+
+        <div class="card reveal">
+          <div class="card-icon">🛡️</div>
+          <h3>Network Security</h3>
+          <p>
+            Network protection, security fundamentals,
+            and secure infrastructure concepts.
+          </p>
+        </div>
+
+        <div class="card reveal">
+          <div class="card-icon">🔍</div>
+          <h3>Cybersecurity</h3>
+          <p>
+            Cybersecurity concepts, ethical hacking,
+            and security awareness.
+          </p>
+        </div>
+
+        <div class="card reveal">
+          <div class="card-icon">📊</div>
+          <h3>SOC Technology</h3>
+          <p>
+            Professional focus on Security Operations Center
+            technologies and security environments.
+          </p>
+        </div>
+
+        <div class="card reveal">
+          <div class="card-icon">💻</div>
+          <h3>Ethical Hacking</h3>
+          <p>
+            Learning and practicing ethical hacking
+            methodologies in authorized lab environments.
+          </p>
+        </div>
+
+        <div class="card reveal">
+          <div class="card-icon">⚙️</div>
+          <h3>IT Infrastructure</h3>
+          <p>
+            Experience in IT infrastructure and
+            network administration environments.
+          </p>
+        </div>
+
+      </div>
     </div>
+  </section>
 
-</section>
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title">Technical <span>Skills</span></h2>
+      <p class="section-subtitle">Technologies and knowledge areas</p>
 
-<!-- Footer -->
-<section class="footer">
-
-    <div class="box-container">
-
-        <div class="box">
-            <h3>Dina Hassan</h3>
-            <p>
-                Cybersecurity | Network Security |
-                Networking | SOC Technology
-            </p>
-        </div>
-
-        <div class="box">
-            <h3>Quick Links</h3>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#education">Education</a>
-            <a href="#experience">Experience</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </div>
-
-        <div class="box">
-            <h3>Connect</h3>
-            <a href="https://linkedin.com/in/dina-hassan-6b8987aa"
-               target="_blank">
-                <i class="fab fa-linkedin"></i> LinkedIn
-            </a>
-        </div>
-
+      <div class="skills-list reveal">
+        <span class="skill">Networking</span>
+        <span class="skill">Cisco Technologies</span>
+        <span class="skill">Network Administration</span>
+        <span class="skill">Network Security</span>
+        <span class="skill">Cybersecurity</span>
+        <span class="skill">SOC Technology</span>
+        <span class="skill">Ethical Hacking</span>
+        <span class="skill">Security Fundamentals</span>
+        <span class="skill">IT Infrastructure</span>
+      </div>
     </div>
+  </section>
 
-    <h1 class="credit">
-        Designed for Dina Hassan
-        <i class="fas fa-heart"></i>
-    </h1>
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="container">
+      <h2 class="section-title">Professional <span>Experience</span></h2>
+      <p class="section-subtitle">My professional journey</p>
 
-</section>
+      <div class="timeline">
 
-<a href="#home" class="fas fa-angle-up" id="scroll-top"
-   aria-label="Scroll to top"></a>
+        <div class="timeline-item reveal">
+          <h3>SOC Technology Engineer</h3>
+          <p>Current Position</p>
+        </div>
 
-<!-- JavaScript -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+        <div class="timeline-item reveal">
+          <h3>Network Security</h3>
+          <p>Previous Professional Experience</p>
+        </div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.5/typed.min.js"></script>
+        <div class="timeline-item reveal">
+          <h3>Network Administrator</h3>
+          <p>Previous Professional Experience</p>
+        </div>
 
-<script src="./assets/js/particles.min.js"></script>
-<script src="./assets/js/app.js"></script>
+      </div>
+    </div>
+  </section>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="container">
+      <h2 class="section-title">Education & <span>Certifications</span></h2>
+      <p class="section-subtitle">Academic and professional development</p>
 
-<script src="https://unpkg.com/scrollreveal"></script>
+      <div class="grid">
 
-<script src="./assets/js/script.js"></script>
+        <div class="card reveal">
+          <div class="card-icon">🎓</div>
+          <h3>Faculty of Engineering</h3>
+          <p>Alexandria University, Egypt</p>
+        </div>
+
+        <div class="card reveal">
+          <div class="card-icon">📜</div>
+          <h3>CCNA</h3>
+          <p>Cisco Certified Network Associate</p>
+        </div>
+
+        <div class="card reveal">
+          <div class="card-icon">📜</div>
+          <h3>CCNP</h3>
+          <p>Cisco Certified Network Professional</p>
+        </div>
+
+        <div class="card reveal">
+          <div class="card-icon">🔐</div>
+          <h3>Ethical Hacking</h3>
+          <p>MCIT Scholarship</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PRACTICAL LEARNING -->
+  <section id="labs">
+    <div class="container">
+      <h2 class="section-title">Practical Learning & <span>Labs</span></h2>
+      <p class="section-subtitle">
+        Areas of hands-on learning and technical practice
+      </p>
+
+      <div class="grid">
+
+        <div class="card reveal">
+          <div class="card-icon">🌐</div>
+          <h3>Networking Labs</h3>
+          <p>
+            Cisco networking exercises, configurations,
+            and troubleshooting practice.
+          </p>
+        </div>
+
+        <div class="card reveal">
+          <div class="card-icon">🔎</div>
+          <h3>Ethical Hacking Labs</h3>
+          <p>
+            Authorized security learning exercises,
+            reconnaissance, and enumeration.
+          </p>
+        </div>
+
+        <div class="card reveal">
+          <div class="card-icon">🛡️</div>
+          <h3>Security Learning</h3>
+          <p>
+            Network defense, security concepts,
+            and cybersecurity practice.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">Let's <span>Connect</span></h2>
+      <p class="section-subtitle">Feel free to reach out</p>
+
+      <div class="contact-card reveal">
+        <p>
+          Interested in cybersecurity, networking,
+          and professional opportunities?
+          Let's connect and exchange knowledge.
+        </p>
+
+        <a class="btn"
+           href="https://www.linkedin.com/in/dina-hassan-6b8987aa"
+           target="_blank" rel="noopener noreferrer">
+          Connect on LinkedIn ↗
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>© <span id="year"></span> Dina Hassan. All rights reserved.</p>
+  <p>Cybersecurity | Networking | SOC Technology</p>
+</footer>
 
 <script>
-    var typed = new Typed(".typing-text", {
-        strings: [
-            "SOC Technology",
-            "Cybersecurity",
-            "Network Security",
-            "Ethical Hacking",
-            "Networking"
-        ],
-        loop: true,
-        typeSpeed: 70,
-        backSpeed: 40,
-        backDelay: 1000
+  // Mobile navigation
+  const menuBtn = document.getElementById("menuBtn");
+  const navLinks = document.getElementById("navLinks");
+
+  menuBtn.addEventListener("click", function () {
+    const isOpen = navLinks.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", isOpen);
+    menuBtn.textContent = isOpen ? "✕" : "☰";
+  });
+
+  document.querySelectorAll(".nav-links a").forEach(function (link) {
+    link.addEventListener("click", function () {
+      navLinks.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+      menuBtn.textContent = "☰";
     });
+  });
+
+  // Typing effect
+  const words = [
+    "SOC Technology Engineer",
+    "Cybersecurity Professional",
+    "Network Security Professional",
+    "Networking Enthusiast"
+  ];
+
+  const typingElement = document.getElementById("typing");
+  let wordIndex = 0;
+  let letterIndex = 0;
+  let deleting = false;
+
+  function typeEffect() {
+    const currentWord = words[wordIndex];
+
+    if (deleting) {
+      letterIndex--;
+    } else {
+      letterIndex++;
+    }
+
+    typingElement.textContent = currentWord.substring(0, letterIndex);
+
+    let delay = deleting ? 45 : 85;
+
+    if (!deleting && letterIndex === currentWord.length) {
+      deleting = true;
+      delay = 1300;
+    } else if (deleting && letterIndex === 0) {
+      deleting = false;
+      wordIndex = (wordIndex + 1) % words.length;
+      delay = 400;
+    }
+
+    setTimeout(typeEffect, delay);
+  }
+
+  typeEffect();
+
+  // Reveal sections on scroll
+  const observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll(".reveal").forEach(function (element) {
+    observer.observe(element);
+  });
+
+  // Footer year
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
 </script>
 
 </body>
